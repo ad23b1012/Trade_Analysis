@@ -1,0 +1,246 @@
+{
+    "regime_stats": [
+        {
+            "Regime": "Extreme Fear",
+            "Total Trades": 21400,
+            "Total Volume (USD)": 114484261.44,
+            "Average Trade Size (USD)": 5349.7318429906545,
+            "Total PnL": 739110.2484899999,
+            "Mean PnL": 34.53786207897196,
+            "Median PnL": 0.0,
+            "Win Rate (%)": 76.21564482029598,
+            "Profit Factor": 2.1615357233166543,
+            "Total Fees": 23888.6339393869
+        },
+        {
+            "Regime": "Fear",
+            "Total Trades": 61837,
+            "Total Volume (USD)": 483324789.79,
+            "Average Trade Size (USD)": 7816.109930785776,
+            "Total PnL": 3357155.4416420003,
+            "Mean PnL": 54.290399625499305,
+            "Median PnL": 0.0,
+            "Win Rate (%)": 87.28864734299518,
+            "Profit Factor": 6.655644032349051,
+            "Total Fees": 92456.9486741548
+        },
+        {
+            "Regime": "Neutral",
+            "Total Trades": 37686,
+            "Total Volume (USD)": 180242063.07999998,
+            "Average Trade Size (USD)": 4782.732661465796,
+            "Total PnL": 1292920.67555,
+            "Mean PnL": 34.30771839807886,
+            "Median PnL": 0.0,
+            "Win Rate (%)": 82.38889806707418,
+            "Profit Factor": 4.321264581464444,
+            "Total Fees": 39374.268303870806
+        },
+        {
+            "Regime": "Greed",
+            "Total Trades": 50303,
+            "Total Volume (USD)": 288582494.72,
+            "Average Trade Size (USD)": 5736.884375086974,
+            "Total PnL": 2150129.272951,
+            "Mean PnL": 42.74355948851957,
+            "Median PnL": 0.0,
+            "Win Rate (%)": 76.89068954559897,
+            "Profit Factor": 3.030941598681295,
+            "Total Fees": 63098.6919791683
+        },
+        {
+            "Regime": "Extreme Greed",
+            "Total Trades": 39992,
+            "Total Volume (USD)": 124465164.57,
+            "Average Trade Size (USD)": 3112.2515645629123,
+            "Total PnL": 2715171.3106730003,
+            "Mean PnL": 67.89286133909283,
+            "Median PnL": 0.0,
+            "Win Rate (%)": 89.16702632714717,
+            "Profit Factor": 11.022783278248015,
+            "Total Fees": 27030.665465150003
+        }
+    ],
+    "herding_stats": [
+        {
+            "Regime": "Extreme Fear",
+            "Open Longs": 7005,
+            "Open Shorts": 3174,
+            "Total Openings": 10179,
+            "Long Ratio": 0.6881815502505158
+        },
+        {
+            "Regime": "Fear",
+            "Open Longs": 17824,
+            "Open Shorts": 10887,
+            "Total Openings": 28711,
+            "Long Ratio": 0.6208073560656194
+        },
+        {
+            "Regime": "Neutral",
+            "Open Longs": 10222,
+            "Open Shorts": 6353,
+            "Total Openings": 16575,
+            "Long Ratio": 0.6167119155354449
+        },
+        {
+            "Regime": "Greed",
+            "Open Longs": 8544,
+            "Open Shorts": 11664,
+            "Total Openings": 20208,
+            "Long Ratio": 0.42280285035629456
+        },
+        {
+            "Regime": "Extreme Greed",
+            "Open Longs": 6300,
+            "Open Shorts": 7663,
+            "Total Openings": 13963,
+            "Long Ratio": 0.45119243715533913
+        }
+    ],
+    "chi_square_test": {
+        "chi2_stat": 3530.8653990894127,
+        "p_value": 0.0,
+        "degrees_of_freedom": 4,
+        "significant_0_05": true
+    },
+    "statistical_tests": {
+        "kruskal_wallis": {
+            "statistic": 1226.9955994737047,
+            "p_value": 2.2377483557731266e-264,
+            "significant_0_05": true
+        },
+        "correlations": {
+            "pearson": {
+                "correlation": 0.008120513598319501,
+                "p_value": 0.00018988827890913167
+            },
+            "spearman": {
+                "correlation": 0.03813391416792187,
+                "p_value": 8.160013932451876e-69
+            }
+        }
+    },
+    "segment_sentiment": [
+        {
+            "Segment": "Active Retail Trader",
+            "Sentiment": "Extreme Fear",
+            "Total PnL": 313821.476853,
+            "Volume Traded (USD)": 33290047.830000002,
+            "Win Rate (%)": 80.53940568475451,
+            "Trade Count": 12897
+        },
+        {
+            "Segment": "Active Retail Trader",
+            "Sentiment": "Extreme Greed",
+            "Total PnL": 2244930.058294,
+            "Volume Traded (USD)": 58861362.23,
+            "Win Rate (%)": 89.8470980371409,
+            "Trade Count": 34261
+        },
+        {
+            "Segment": "Active Retail Trader",
+            "Sentiment": "Fear",
+            "Total PnL": 1018028.2145739999,
+            "Volume Traded (USD)": 82402771.35,
+            "Win Rate (%)": 86.83359052217632,
+            "Trade Count": 41067
+        },
+        {
+            "Segment": "Active Retail Trader",
+            "Sentiment": "Greed",
+            "Total PnL": 702502.6516709998,
+            "Volume Traded (USD)": 88130526.5,
+            "Win Rate (%)": 74.03339407969266,
+            "Trade Count": 39185
+        },
+        {
+            "Segment": "Active Retail Trader",
+            "Sentiment": "Neutral",
+            "Total PnL": 580969.520113,
+            "Volume Traded (USD)": 48409832.79000001,
+            "Win Rate (%)": 81.15724885844749,
+            "Trade Count": 29197
+        },
+        {
+            "Segment": "Casual Trader",
+            "Sentiment": "Extreme Fear",
+            "Total PnL": 156425.814516,
+            "Volume Traded (USD)": 5008112.4399999995,
+            "Win Rate (%)": 68.90459363957598,
+            "Trade Count": 1713
+        },
+        {
+            "Segment": "Casual Trader",
+            "Sentiment": "Extreme Greed",
+            "Total PnL": 338545.424315,
+            "Volume Traded (USD)": 3259378.04,
+            "Win Rate (%)": 99.31972789115646,
+            "Trade Count": 1342
+        },
+        {
+            "Segment": "Casual Trader",
+            "Sentiment": "Fear",
+            "Total PnL": 265596.216719,
+            "Volume Traded (USD)": 8880940.629999999,
+            "Win Rate (%)": 87.96445880452343,
+            "Trade Count": 2626
+        },
+        {
+            "Segment": "Casual Trader",
+            "Sentiment": "Greed",
+            "Total PnL": 380909.04425599996,
+            "Volume Traded (USD)": 4171742.0999999996,
+            "Win Rate (%)": 99.2964824120603,
+            "Trade Count": 2063
+        },
+        {
+            "Segment": "Casual Trader",
+            "Sentiment": "Neutral",
+            "Total PnL": 143485.71792799997,
+            "Volume Traded (USD)": 2709837.8899999997,
+            "Win Rate (%)": 89.0625,
+            "Trade Count": 495
+        },
+        {
+            "Segment": "Whale / Institutional Trader",
+            "Sentiment": "Extreme Fear",
+            "Total PnL": 268862.9571209999,
+            "Volume Traded (USD)": 76186101.17,
+            "Win Rate (%)": 70.1040118870728,
+            "Trade Count": 6790
+        },
+        {
+            "Segment": "Whale / Institutional Trader",
+            "Sentiment": "Extreme Greed",
+            "Total PnL": 131695.828064,
+            "Volume Traded (USD)": 62344424.3,
+            "Win Rate (%)": 75.366568914956,
+            "Trade Count": 4389
+        },
+        {
+            "Segment": "Whale / Institutional Trader",
+            "Sentiment": "Fear",
+            "Total PnL": 2073531.0103489999,
+            "Volume Traded (USD)": 392041077.81,
+            "Win Rate (%)": 88.26789293715363,
+            "Trade Count": 18144
+        },
+        {
+            "Segment": "Whale / Institutional Trader",
+            "Sentiment": "Greed",
+            "Total PnL": 1066717.577024,
+            "Volume Traded (USD)": 196280226.12,
+            "Win Rate (%)": 86.10108303249098,
+            "Trade Count": 9055
+        },
+        {
+            "Segment": "Whale / Institutional Trader",
+            "Sentiment": "Neutral",
+            "Total PnL": 568465.4375090001,
+            "Volume Traded (USD)": 129122392.39999999,
+            "Win Rate (%)": 86.43381422424703,
+            "Trade Count": 7994
+        }
+    ]
+}
